@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch & Timer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+    <header><h1>Stopwatch & Timer</h1></header>
+    <div class="body"></div>
+    <nav>
+      <div class="stopwatch">
+        <h2>Stopwatch</h2>
+      </div>
+      <div class="timer">
+        <h2>Timer</h2>
+      </div>
+    </nav>
+    <main>
+      <div id="box">
+        <h2>Stopwatch</h2>
+          <h1 id="stopwatch-display">00:00:00.000</h1>
+        <div class="buttons">
+          <button id="start-btn">start</button>
+          <button id="pause-btn">pause</button>
+          <button id="reset-btn">reset</button>
+          <button id="lap-btn">lap</button>
+        </div>
+      </div>
+      <div id="history">
+    <h2>LAP HISTORY</h2>
+    <ul id="laps"></ul>
+    <button id="clear-laps">CLEAR LAPS</button>
+</div>
+    </main>
+    </section>
+    <section>
+      <h2>Timer</h2>
+      <label>
+    <h2>Hours</h2>
+    <input type="number" id="hours-input"
+    placeholder="Enter Hours" min="0">
+</label>
+
+<label>
+    <h2>Minutes</h2>
+    <input type="number" id="minutes-input"
+    placeholder="Enter Minutes" min="0" max="59">
+</label>
+
+<label>
+    <h2>Seconds</h2>
+    <input type="number" id="seconds-input"
+    placeholder="Enter Seconds" min="0" max="59">
+</label>
+      <main>
+      <div id="box">
+        <h2>Timer</h2>
+          <h1 id="timer-display">00:00:00</h1>
+        <div class="buttons">
+          <button id="start-btn1">start</button>
+          <button id="pause-btn1">pause</button>
+          <button id="reset-btn1">reset</button>
+        </div>
+      </div>
+    </main>
+    </section>
+        <script src="script.js"></script>
+  </body>
+</html>
